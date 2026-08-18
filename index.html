@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase - Online Shopping</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">Shop<span>Ease</span></div>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#categories">Categories</a>
+        <a href="#offers">Offers</a>
+        <a href="#cart">Cart 🛒 <b id="cartCount">0</b></a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HOME -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="tag">WELCOME TO SHOPEASE</p>
+        <h1>Everything You Love,<br><span>All in One Place.</span></h1>
+        <p>Discover stylish fashion, useful gadgets and everyday essentials at great prices.</p>
+        <a class="btn" href="#products">Shop Now</a>
+      </div>
+    </section>
+
+    <!-- 2. PRODUCTS -->
+    <section id="products" class="section">
+      <div class="section-title">
+        <p>OUR COLLECTION</p>
+        <h2>Featured Products</h2>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-icon">👕</div>
+          <h3>Classic T-Shirt</h3>
+          <p>Comfortable cotton casual wear.</p>
+          <strong>₹499</strong>
+          <button onclick="addToCart('Classic T-Shirt', 499)">Add to Cart</button>
+        </article>
+        <article class="product-card">
+          <div class="product-icon">🎧</div>
+          <h3>Wireless Headphones</h3>
+          <p>Enjoy clear sound everywhere.</p>
+          <strong>₹1,299</strong>
+          <button onclick="addToCart('Wireless Headphones', 1299)">Add to Cart</button>
+        </article>
+        <article class="product-card">
+          <div class="product-icon">👟</div>
+          <h3>Sports Shoes</h3>
+          <p>Lightweight shoes for daily comfort.</p>
+          <strong>₹1,899</strong>
+          <button onclick="addToCart('Sports Shoes', 1899)">Add to Cart</button>
+        </article>
+        <article class="product-card">
+          <div class="product-icon">⌚</div>
+          <h3>Smart Watch</h3>
+          <p>Modern design with smart features.</p>
+          <strong>₹2,499</strong>
+          <button onclick="addToCart('Smart Watch', 2499)">Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. CATEGORIES -->
+    <section id="categories" class="section alt">
+      <div class="section-title">
+        <p>SHOP BY</p>
+        <h2>Categories</h2>
+      </div>
+      <div class="category-grid">
+        <div class="category">👗<h3>Fashion</h3><p>Trendy styles</p></div>
+        <div class="category">📱<h3>Electronics</h3><p>Smart gadgets</p></div>
+        <div class="category">👟<h3>Footwear</h3><p>Walk in comfort</p></div>
+        <div class="category">🏠<h3>Home</h3><p>Everyday essentials</p></div>
+      </div>
+    </section>
+
+    <!-- 4. OFFERS -->
+    <section id="offers" class="offer-section">
+      <div>
+        <p class="tag">LIMITED TIME</p>
+        <h2>Big Deals, Better Choices!</h2>
+        <p>Get up to <strong>50% OFF</strong> on selected products.</p>
+        <a class="btn light" href="#products">Explore Offers</a>
+      </div>
+      <div class="offer-badge">50%<small>OFF</small></div>
+    </section>
+
+    <!-- 5. CART -->
+    <section id="cart" class="section">
+      <div class="section-title">
+        <p>YOUR SELECTION</p>
+        <h2>Shopping Cart</h2>
+      </div>
+      <div class="cart-box">
+        <div id="cartItems"><p>Your cart is empty.</p></div>
+        <div class="cart-total">
+          <span>Total: ₹<b id="cartTotal">0</b></span>
+          <button onclick="checkout()">Checkout</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT -->
+    <section id="contact" class="section alt">
+      <div class="section-title">
+        <p>GET IN TOUCH</p>
+        <h2>Contact Us</h2>
+      </div>
+      <form class="contact-form" onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo">Shop<span>Ease</span></div>
+    <p>Simple. Stylish. Smart Shopping.</p>
+    <p>© 2026 ShopEase. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
